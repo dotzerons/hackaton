@@ -1,0 +1,14 @@
+$TTL    3600
+@       IN      SOA     ns1.d0.to. db.d0. (
+                        2025083101  ; Serial: YYYYMMDDnn
+                        3600        ; Refresh (1 hora)
+                        1800        ; Retry (30 minutos)
+                        1209600     ; Expire (14 días)
+                        86400       ; Minimum TTL (1 día)
+)
+        IN      NS      ns1.d0.to.
+        IN      NS      ns2.d0.to.
+ns1 IN A 149.112.111.1
+ns2 IN A 149.112.111.0
+dot IN A 23.131.184.84
+$INCLUDE "/etc/bind/d0/d0.to"

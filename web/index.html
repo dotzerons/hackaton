@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DotZero</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        font-family: system-ui, -apple-system, sans-serif;
+        background: #0f172a;
+        color: #f8fafc;
+      }
+
+      .panel {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 14px 24px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 16px;
+        color: #ffffff;
+        background: #2563eb;
+      }
+
+      .btn:hover {
+        background: #1d4ed8;
+      }
+
+      .btn-secondary {
+        background: #334155;
+      }
+
+      .btn-secondary:hover {
+        background: #475569;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="panel">
+      <a class="btn" href="/register">Register Domain</a>
+      <a class="btn btn-secondary" href="/setns">Set Name Servers</a>
+      <a class="btn btn-secondary" href="/resolv">On-Chain Domain Lookup</a>
+    </main>
+  </body>
+</html>

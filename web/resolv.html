@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DotZero - Resolver</title>
+<script>
+      if (typeof globalThis.global === "undefined") {
+        globalThis.global = globalThis;
+      }
+      if (typeof global === "undefined") {
+        var global = globalThis;
+      }
+      if (typeof globalThis.process === "undefined") {
+        globalThis.process = { env: { NODE_ENV: "development" }, browser: true };
+      } else if (typeof globalThis.process.browser === "undefined") {
+        globalThis.process.browser = true;
+      }
+      if (typeof process === "undefined") {
+        var process = globalThis.process;
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/resolv.tsx"></script>
+  </body>
+</html>
