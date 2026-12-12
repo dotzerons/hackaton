@@ -51,12 +51,12 @@ Follow these steps in order before starting the application:
 3. **Configure PHP Zone update cron:**
    Run crontab -e  and configure cronjob:
    ```bash
-   0 0 * * * php -q /root/hackaton/dnsserve/zones.php
+   0 0 * * * php -q /root/hackaton/dnsserver/zones.php
 
 4. **Configure PHP Zone update cron:**
    Run crontab -e  and configure cronjob:
    ```bash
-   0 0 * * * php -q /root/hackaton/dnsserve/zones.php
+   0 0 * * * php -q /root/hackaton/dnsserver/zones.php
 
 ## Supported TLDs
 
